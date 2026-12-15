@@ -11,6 +11,7 @@
   <a href="#featured-projects"><img src="https://img.shields.io/badge/Explore%20my%20work-06B6D4?style=for-the-badge&logo=github&logoColor=white" alt="Explore my work" /></a>
   <a href="https://github.com/arnavmorecse?tab=repositories"><img src="https://img.shields.io/badge/All%20repositories-172554?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" /></a>
   <a href="https://github.com/arnavmorecse"><img src="https://img.shields.io/badge/Follow-0B1020?style=for-the-badge&logo=github&logoColor=white" alt="Follow Arnav on GitHub" /></a>
+  <a href="https://www.linkedin.com/in/arnav-more-81a973286/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Arnav on LinkedIn" /></a>
 </div>
 
 ## Hey, I'm Arnav 👋
